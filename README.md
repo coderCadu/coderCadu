@@ -12,6 +12,8 @@ I've been in this way for 7 years. I started in a photography studio where I was
 - I developed a solution to consolidate SMS messages into a single chat, displaying a company logo and verified badge for clients utilizing the Verified SMS (VSMS) service. This project, built in collaboration with Google, required integration with Google’s messaging app and became its main defense against scams and fraud on the platform.
 - I delivered the "Line Management" project allowing corporate users to allocate data and call time across accounts. Thanks to its ease of use and clarity in managing lines, data, and voice, about 80% of managers migrated to the tool, making it a core product for the company’s B2B line management.
 - I contributed to the eSIM project, a solution enabling embedded SIM management within devices, which grew to over 10,000 daily activations.
+- I've been a Tech Lead and Software Architect at Telefonica BR (Vivo) since September 2026. I lead the squad, removing technical and organizational blockers, and mentor team members to help raise our technical bar.
+- I prioritize the quality of specs and technical design, so they provide solid context for AI-assisted coding and keep the project's quality high. Day to day, I apply company-approved AI practices and practice harness engineering with SDD (Spec-Driven Development), with guardrails, cross-review by a second AI model, and security validation.
 
 ---
 
