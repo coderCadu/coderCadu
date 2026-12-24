@@ -12,6 +12,15 @@ I've been in this way for 7 years. I started in a photography studio where I was
 - I developed a solution to consolidate SMS messages into a single chat, displaying a company logo and verified badge for clients utilizing the Verified SMS (VSMS) service. This project, built in collaboration with Google, required integration with Google’s messaging app and became its main defense against scams and fraud on the platform.
 - I delivered the "Line Management" project allowing corporate users to allocate data and call time across accounts. Thanks to its ease of use and clarity in managing lines, data, and voice, about 80% of managers migrated to the tool, making it a core product for the company’s B2B line management.
 - I contributed to the eSIM project, a solution enabling embedded SIM management within devices, which grew to over 10,000 daily activations.
+- Lead the squad, working to remove technical and organizational blockers that impact task progress.
+- Mentor team members to help raise the squad's technical bar.
+- Apply company-approved AI practices in day-to-day development work.
+- Prioritize the quality of specs and technical design so they provide solid context for AI-assisted coding, keeping the project's quality high.
+- Practice harness engineering with SDD (Spec-Driven Development), setting up guardrails, cross-review by a second AI model, and security validation in the AI-assisted development workflow.
+- Mentored a developer on the squad, who was promoted from intern to mid-level developer.
+- Worked alongside the tech lead defining stories and their technical details before handing them off to the squad.
+- Led the eSIM B2B interface revamp project, modernizing the design and implementing responsiveness and accessibility.
+- Built technical support features for businesses in the Vivo App.
 
 ---
 
